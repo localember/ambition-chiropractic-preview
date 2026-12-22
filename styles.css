@@ -454,3 +454,10 @@ details[open] summary::after { content: "\2212"; background: var(--cyan); color:
   .related-section { padding-block: 44px; }
   .related-links { grid-template-columns: 1fr; }
 }
+
+/* Mobile inner hero: tighten vertical spacing so the Book Your Visit button clears the sticky call/book bar at 390x844 */
+@media (max-width: 680px) {
+  .inner-hero .wrap { padding-block: 20px 36px; }
+  .inner-hero .crumbs { margin-bottom: 8px; }
+  .inner-hero p.lead { margin-bottom: 18px; }
+}
